@@ -56,3 +56,9 @@ python-dotenv
 ## Project Purpose
 
 This project was developed to practice Python backend fundamentals, MySQL integration, input validation, and secure password storage.
+
+## Future Improvements
+
+- Add a user login system
+- Add automated tests
+- Improve database error handling
